@@ -28,6 +28,8 @@
   # Offer 只有用户明确说明才可传值。
 
 时间统一规范为 YYYY-MM-DD（读取时兼容 2026/12/31 与 Excel 日期序列值）。
+time 的语义：最新的进度日期；有面试（interview 有值）时应填面试约定的那一天，
+而不是收到通知/截图的那天；没有面试时填最新一次沟通/投递进展的日期。
 
 CLI:
   python3 sync_plan.py plan  [--items FILE] [--today YYYY-MM-DD] [--json]
